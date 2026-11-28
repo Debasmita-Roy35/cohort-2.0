@@ -1,0 +1,81 @@
+@font-face {
+    font-family: mora;
+    src: url('./Moralana DEMO.otf');
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: mora;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    background-color: white;
+    height: 100%;
+    width: 100%;
+    color: black;
+}
+#nav{
+    padding: 30px 50px;
+}
+#nav a{
+    color: black;
+    font-size: 25px;
+    margin-right: 30px;
+    text-decoration: none;
+}
+#main>h1{
+    font-size: 170px;
+    font-weight: 400px;
+    padding-left: 500px;
+}
+#btmleft{
+    width: 300px;
+    position: absolute;
+    bottom: 14%;
+    left: 3%;
+}
+#btmleft h3{
+    font-size: 30px;
+}
+#btmleft h4{
+    margin-top: 15px;
+}
+#btmbar{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 30px 0;
+    padding-left: 70px;
+    position: absolute;
+    bottom: 0px;
+    left: 0%;
+}
+#btmbar a{
+    color: black;
+    text-decoration: none;
+    font-size: 32px;
+    margin-right: 30px;
+}
+#main>img{
+    position: absolute;
+    height: 350px;
+}
+#main #hoodie1{
+    height: 350px;
+    top: 47%;
+    left: 60%;
+}
+#main #hoodie2{
+    height: 290px;
+    top: 50%;
+    left: 40%;
+}
+#main #hoodie3{
+    height: 200px;
+    top: 70%;
+    left: 50%;
+}

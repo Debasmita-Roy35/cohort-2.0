@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: mora;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background:#0f172a;
+}
+.navbar{
+  grid-area: header;
+  width:100%;
+  padding:20px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#1e293b;
+}
+
+.logo{
+  color:white;
+  font-size:28px;
+  font-weight:bold;
+}
+
+.nav-links{
+  display:flex;
+  list-style:none;
+  gap:30px;
+}
+
+.nav-links a{
+  color:white;
+  text-decoration:none;
+  font-size:20px;
+  transition:0.3s;
+}
+
+.nav-links a:hover{
+  color:#38bdf8;
+}
+
+.buttons{
+   display:flex;
+   gap:10px;
+}
+
+.btn{
+   padding:10px 20px;
+   border:none;
+   border-radius:8px;
+   background:#38bdf8;
+   color:white;
+   cursor:pointer;
+}
+main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: 70px 1fr 1fr;
+    grid-template-areas: "header header header" 
+                         "section section section"
+                         "div1 div2 div3";
+}
+
+section{
+    background-color: green;
+    grid-area: section;
+}
+#pic{
+    height: 300px;
+    width: 350px;
+    background-color: white;
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+}
+#pic{
+    background-color: blue;
+    grid-area: div1;
+}
+#pic img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+#bttm{
+    height: 25%;
+    width: 100%;
+    background-color: crimson;
+    position: absolute;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(transparent,black);
+    bottom: -40%;
+    transition: all 0.5s ease;
+}
+#div2{
+    background-color: rgb(227, 17, 182);
+    grid-area: div2;
+}
+#div3{
+    background-color: rgb(162, 208, 35);
+    grid-area: div3;
+}

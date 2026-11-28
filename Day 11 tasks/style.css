@@ -1,0 +1,48 @@
+@font-face {
+    font-family: beach;
+    src: url(./BeachFlower-Bold.otf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#beach{
+    height: 100%;
+    width: 100%;
+    background-image: url(./sunset.jpg);
+    background-size: cover;
+    background-position: center;
+}
+button{
+    position: absolute;
+    top: 68%;
+    left: 47%;
+    transform: translate(-50%,-50%);
+    padding: 20px 40px;
+    font-size: 20px;
+    font-family: beach;
+    color: black;
+    background-color: transparent;
+    font-size: 50px;
+    border: None;
+    cursor: grab;
+}
+button:active{
+    cursor: grabbing;
+}
+p{
+    position: absolute;
+    top: 75%;
+    left: 40%;
+    transform: translateX(-30%);
+    font-size: 30px;
+    font-family: beach;
+    color: white;
+    background-color: black;
+    font-size: 60px;
+}
